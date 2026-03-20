@@ -1,0 +1,653 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LUNE SHOP - 세련된 여성 쇼핑몰</title>
+    <meta
+      name="description"
+      content="여성 30대를 위한 세련된 라이프스타일 쇼핑몰. 신상, 베스트, 큐레이션까지 한눈에."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+    <div class="page-bg" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="topbar">
+        <div class="container topbar-inner">
+          <span class="pill">무료배송 · 5만원 이상</span>
+          <span class="topbar-text">오늘의 큐레이션: “봄의 결, 은은한 컬러”</span>
+        </div>
+      </div>
+
+      <div class="header-main container">
+        <div class="logo" aria-label="LUNE SHOP 홈">
+          <span class="logo-mark" aria-hidden="true"></span>
+          <div class="logo-text">
+            <span class="brand">LUNE</span>
+            <span class="brand-sub">SHOP</span>
+          </div>
+        </div>
+
+        <nav class="desktop-nav" aria-label="주요 메뉴">
+          <a class="nav-link" href="#featured">신상</a>
+          <a class="nav-link" href="#featured">베스트</a>
+          <a class="nav-link" href="#categories">원피스</a>
+          <a class="nav-link" href="#categories">상의</a>
+          <a class="nav-link" href="#categories">가방</a>
+          <a class="nav-link" href="#categories">뷰티</a>
+        </nav>
+
+        <div class="header-actions">
+          <form class="search" role="search" aria-label="사이트 검색">
+            <label class="sr-only" for="site-search">검색</label>
+            <input id="site-search" name="q" type="search" placeholder="원하는 스타일을 검색해보세요" />
+            <button class="search-btn" type="submit" aria-label="검색 실행">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M10.5 18.5C14.365 18.5 17.5 15.365 17.5 11.5C17.5 7.635 14.365 4.5 10.5 4.5C6.635 4.5 3.5 7.635 3.5 11.5C3.5 15.365 6.635 18.5 10.5 18.5Z"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M20.5 20.5L16.6 16.6"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+          </form>
+
+          <button class="icon-btn" type="button" aria-label="위시리스트">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M12 21s-7-4.534-9.2-8.64C1.1 9.24 2.8 6.8 5.5 6.2c1.6-.35 3.2.25 4.2 1.35 1-1.1 2.6-1.7 4.2-1.35 2.7.6 4.4 3.04 2.7 6.16C19 16.466 12 21 12 21Z"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+
+          <button class="icon-btn" type="button" aria-label="장바구니">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M6.5 9.5h15l-1.2 11H7.7L6.5 9.5Z"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M6.5 9.5 5.7 6.2H2.8"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M9 12.5v-1.2c0-1.7 1.4-3.1 3.1-3.1h0.8c1.7 0 3.1 1.4 3.1 3.1v1.2"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+        </div>
+
+        <button class="hamburger" type="button" aria-label="메뉴 열기" aria-expanded="false" data-menu-toggle>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+
+      <div class="mobile-nav" data-mobile-nav hidden>
+        <div class="mobile-nav-inner">
+          <div class="mobile-search">
+            <form class="search" role="search" aria-label="모바일 검색">
+              <label class="sr-only" for="site-search-mobile">검색</label>
+              <input id="site-search-mobile" name="q" type="search" placeholder="원하는 스타일을 검색해보세요" />
+              <button class="search-btn" type="submit" aria-label="검색 실행">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path
+                    d="M10.5 18.5C14.365 18.5 17.5 15.365 17.5 11.5C17.5 7.635 14.365 4.5 10.5 4.5C6.635 4.5 3.5 7.635 3.5 11.5C3.5 15.365 6.635 18.5 10.5 18.5Z"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M20.5 20.5L16.6 16.6"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+            </form>
+          </div>
+
+          <nav class="mobile-links" aria-label="모바일 메뉴">
+            <a class="nav-link" href="#featured">신상</a>
+            <a class="nav-link" href="#featured">베스트</a>
+            <a class="nav-link" href="#categories">원피스</a>
+            <a class="nav-link" href="#categories">상의</a>
+            <a class="nav-link" href="#categories">가방</a>
+            <a class="nav-link" href="#categories">뷰티</a>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero container" aria-label="쇼핑몰 메인 배너">
+        <div class="hero-copy">
+          <div class="hero-tag">
+            <span class="spark" aria-hidden="true"></span>
+            <span>여성 30대를 위한 세련된 큐레이션</span>
+          </div>
+          <h2 class="hero-title">
+            오늘의 무드에 맞춰
+            <span class="accent">바로 선택</span>하세요
+          </h2>
+          <p class="hero-desc">신상 · 베스트 · 브랜드 스토리까지 한눈에. “꾸안꾸”를 더 아름답게.</p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#featured">신상 보기</a>
+            <a class="btn btn-ghost" href="#curation">스타일 큐레이션</a>
+          </div>
+
+          <div class="hero-metrics" role="list" aria-label="핵심 포인트">
+            <div class="metric" role="listitem">
+              <span class="metric-num">4,800+</span>
+              <span class="metric-label">리뷰</span>
+            </div>
+            <div class="metric" role="listitem">
+              <span class="metric-num">주 3회</span>
+              <span class="metric-label">신상 업데이트</span>
+            </div>
+            <div class="metric" role="listitem">
+              <span class="metric-num">당일출고</span>
+              <span class="metric-label">빠른 배송</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-card hero-card-1">
+            <div class="hero-card-top">
+              <span class="chip chip-new">NEW</span>
+              <span class="chip chip-tone">Soft</span>
+            </div>
+            <div class="hero-card-body">
+              <div class="thumb-swatch"></div>
+              <div class="hero-card-text">
+                <strong>라이트 니트 셋업</strong>
+                <span>차분한 실루엣, 데일리 완성</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-card hero-card-2">
+            <div class="hero-card-top">
+              <span class="chip chip-best">BEST</span>
+              <span class="chip chip-tone2">Warm</span>
+            </div>
+            <div class="hero-card-body">
+              <div class="thumb-swatch thumb-swatch-2"></div>
+              <div class="hero-card-text">
+                <strong>원피스 무드 원단</strong>
+                <span>움직임이 예쁜 라인</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-blob"></div>
+          <div class="hero-grid"></div>
+        </div>
+      </section>
+
+      <section class="section container" id="caution" aria-hidden="true" style="display:none">
+        <!-- Placeholder -->
+      </section>
+
+      <section class="section container" id="categories" aria-label="카테고리">
+        <div class="section-head">
+          <h2 class="section-title">취향별 카테고리</h2>
+          <p class="section-sub">오늘 기분에 맞게, 한 번에 찾아보세요.</p>
+        </div>
+
+        <div class="category-grid" role="list" aria-label="카테고리 목록">
+          <a class="cat" role="listitem" href="#categories">
+            <span class="cat-icon" aria-hidden="true">✶</span>
+            <span class="cat-title">원피스</span>
+            <span class="cat-sub">여성스러운 라인</span>
+          </a>
+          <a class="cat" role="listitem" href="#categories">
+            <span class="cat-icon" aria-hidden="true">⌁</span>
+            <span class="cat-title">상의</span>
+            <span class="cat-sub">꾸안꾸 데일리</span>
+          </a>
+          <a class="cat" role="listitem" href="#categories">
+            <span class="cat-icon" aria-hidden="true">⟡</span>
+            <span class="cat-title">가방</span>
+            <span class="cat-sub">손에 착, 분위기</span>
+          </a>
+          <a class="cat" role="listitem" href="#categories">
+            <span class="cat-icon" aria-hidden="true">✺</span>
+            <span class="cat-title">뷰티</span>
+            <span class="cat-sub">피부결 컨디션</span>
+          </a>
+          <a class="cat" role="listitem" href="#featured">
+            <span class="cat-icon" aria-hidden="true">★</span>
+            <span class="cat-title">신상</span>
+            <span class="cat-sub">이번 주 Pick</span>
+          </a>
+          <a class="cat" role="listitem" href="#featured">
+            <span class="cat-icon" aria-hidden="true">♡</span>
+            <span class="cat-title">베스트</span>
+            <span class="cat-sub">후기 많은 상품</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section container" id="featured" aria-label="추천 상품">
+        <div class="section-head section-head-row">
+          <div>
+            <h2 class="section-title">이번 주 추천</h2>
+            <p class="section-sub">여성 30대의 “핏+무드”를 담았습니다. (데이터는 나중에 연결)</p>
+          </div>
+          <a class="link-cta" href="#more">
+            더 보기
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div class="product-grid" role="list" aria-label="상품 목록">
+          <article class="product" role="listitem">
+            <a class="product-link" href="#" aria-label="상품 1 보기">
+              <div class="product-thumb" style="--a:#FCE7F3;--b:#E6F0FF">
+                <span class="product-chip product-chip-new">NEW</span>
+              </div>
+              <div class="product-meta">
+                <div class="product-title">라이트 니트 셋업</div>
+                <div class="product-desc">부드러운 컬러감 · 데일리 루틴</div>
+                <div class="product-bottom">
+                  <span class="price">59,000원</span>
+                  <span class="rating" aria-label="평점 4.7점">
+                    ★ 4.7
+                  </span>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <article class="product" role="listitem">
+            <a class="product-link" href="#" aria-label="상품 2 보기">
+              <div class="product-thumb" style="--a:#FFEFE1;--b:#E7FFF1">
+                <span class="product-chip product-chip-best">BEST</span>
+              </div>
+              <div class="product-meta">
+                <div class="product-title">무드 원피스</div>
+                <div class="product-desc">움직임이 예쁜 실루엣 · 봄 시즌</div>
+                <div class="product-bottom">
+                  <span class="price">79,000원</span>
+                  <span class="rating" aria-label="평점 4.8점">
+                    ★ 4.8
+                  </span>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <article class="product" role="listitem">
+            <a class="product-link" href="#" aria-label="상품 3 보기">
+              <div class="product-thumb" style="--a:#EDE5FF;--b:#E0F6FF">
+                <span class="product-chip product-chip-tone">Soft</span>
+              </div>
+              <div class="product-meta">
+                <div class="product-title">시스루 블라우스</div>
+                <div class="product-desc">은은한 광택 · 라이트 레이어링</div>
+                <div class="product-bottom">
+                  <span class="price">49,000원</span>
+                  <span class="rating" aria-label="평점 4.6점">
+                    ★ 4.6
+                  </span>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <article class="product" role="listitem">
+            <a class="product-link" href="#" aria-label="상품 4 보기">
+              <div class="product-thumb" style="--a:#EFFFF0;--b:#FFF0F7">
+                <span class="product-chip product-chip-tone2">Warm</span>
+              </div>
+              <div class="product-meta">
+                <div class="product-title">핀턱 팬츠</div>
+                <div class="product-desc">자연스러운 핏 · 출근/모임 모두</div>
+                <div class="product-bottom">
+                  <span class="price">65,000원</span>
+                  <span class="rating" aria-label="평점 4.7점">
+                    ★ 4.7
+                  </span>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <article class="product" role="listitem">
+            <a class="product-link" href="#" aria-label="상품 5 보기">
+              <div class="product-thumb" style="--a:#F5F0E9;--b:#DFF2FF">
+                <span class="product-chip product-chip-new">NEW</span>
+              </div>
+              <div class="product-meta">
+                <div class="product-title">미니 크로스백</div>
+                <div class="product-desc">가벼운 무게감 · 데일리 포인트</div>
+                <div class="product-bottom">
+                  <span class="price">39,000원</span>
+                  <span class="rating" aria-label="평점 4.5점">
+                    ★ 4.5
+                  </span>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <article class="product" role="listitem">
+            <a class="product-link" href="#" aria-label="상품 6 보기">
+              <div class="product-thumb" style="--a:#FFE6EE;--b:#E6FFF9">
+                <span class="product-chip product-chip-best">BEST</span>
+              </div>
+              <div class="product-meta">
+                <div class="product-title">데일리 스카프</div>
+                <div class="product-desc">여성스러운 무드 · 룩 완성</div>
+                <div class="product-bottom">
+                  <span class="price">29,000원</span>
+                  <span class="rating" aria-label="평점 4.8점">
+                    ★ 4.8
+                  </span>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <article class="product" role="listitem">
+            <a class="product-link" href="#" aria-label="상품 7 보기">
+              <div class="product-thumb" style="--a:#E9EDFF;--b:#FFF1D8">
+                <span class="product-chip product-chip-tone">Soft</span>
+              </div>
+              <div class="product-meta">
+                <div class="product-title">슬림 라운드 티</div>
+                <div class="product-desc">톤다운 컬러 · 레이어드 필수</div>
+                <div class="product-bottom">
+                  <span class="price">22,000원</span>
+                  <span class="rating" aria-label="평점 4.6점">
+                    ★ 4.6
+                  </span>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <article class="product" role="listitem">
+            <a class="product-link" href="#" aria-label="상품 8 보기">
+              <div class="product-thumb" style="--a:#E7FFE9;--b:#EDE5FF">
+                <span class="product-chip product-chip-tone2">Warm</span>
+              </div>
+              <div class="product-meta">
+                <div class="product-title">리추얼 립 틴트</div>
+                <div class="product-desc">자연스러운 발색 · 데일리 지속</div>
+                <div class="product-bottom">
+                  <span class="price">18,000원</span>
+                  <span class="rating" aria-label="평점 4.4점">
+                    ★ 4.4
+                  </span>
+                </div>
+              </div>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container" id="caution-2" aria-hidden="true" style="display:none"></section>
+
+      <section class="section container" id="promos" aria-label="프로모션 영역">
+        <div class="two-col">
+          <div class="promo promo-a" aria-hidden="true">
+            <div class="promo-inner">
+              <span class="promo-kicker">이번 주 혜택</span>
+              <h3 class="promo-title">“꾸안꾸” 완성 세트</h3>
+              <p class="promo-desc">니트+팬츠+액세서리 조합으로 데일리 룩을 한 번에.</p>
+              <div class="promo-badges" role="list" aria-label="혜택 배지">
+                <span class="badge" role="listitem">세트 할인</span>
+                <span class="badge" role="listitem">무료교환</span>
+                <span class="badge" role="listitem">오늘만</span>
+              </div>
+              <a class="btn btn-primary btn-sm" href="#set">세트 보기</a>
+            </div>
+          </div>
+
+          <div class="promo promo-b" aria-hidden="true">
+            <div class="promo-inner">
+              <span class="promo-kicker">스타일 픽</span>
+              <h3 class="promo-title">30대의 “핏 밸런스”</h3>
+              <p class="promo-desc">몸에 예쁘게 붙는 건 기본, 활동에도 편안함까지.</p>
+              <div class="checklist" role="list" aria-label="체크 항목">
+                <div class="check" role="listitem">
+                  <span class="check-ico" aria-hidden="true">✓</span>
+                  <span>체형 보완 실루엣</span>
+                </div>
+                <div class="check" role="listitem">
+                  <span class="check-ico" aria-hidden="true">✓</span>
+                  <span>계절감 있는 원단</span>
+                </div>
+                <div class="check" role="listitem">
+                  <span class="check-ico" aria-hidden="true">✓</span>
+                  <span>매일 입어도 부담 없는 디자인</span>
+                </div>
+              </div>
+              <a class="btn btn-ghost btn-sm" href="#curation">큐레이션 보기</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container" id="coration" style="display:none" aria-hidden="true"></section>
+
+      <section class="section container" id="brand" aria-label="브랜드 스토리">
+        <div class="story">
+          <div class="story-media" aria-hidden="true">
+            <div class="story-frame">
+              <div class="story-glow"></div>
+              <div class="story-label">LUNE CURATION</div>
+            </div>
+          </div>
+          <div class="story-content">
+            <div class="section-head section-head-left">
+              <h2 class="section-title">여성 30대를 위한 라이프스타일</h2>
+              <p class="section-sub">과하지 않게, 하지만 확실하게. 무드에 맞춘 선택을 돕습니다.</p>
+            </div>
+
+            <div class="story-points" role="list" aria-label="핵심 가치">
+              <div class="point" role="listitem">
+                <span class="point-ico" aria-hidden="true">✿</span>
+                <div>
+                  <strong>핏 중심 디자인</strong>
+                  <span class="point-desc">일상에서도 예쁘게 유지되는 밸런스</span>
+                </div>
+              </div>
+              <div class="point" role="listitem">
+                <span class="point-ico" aria-hidden="true">⌁</span>
+                <div>
+                  <strong>컬러 큐레이션</strong>
+                  <span class="point-desc">톤을 맞춰 “어울림”을 자동으로</span>
+                </div>
+              </div>
+              <div class="point" role="listitem">
+                <span class="point-ico" aria-hidden="true">⟡</span>
+                <div>
+                  <strong>데일리 편안함</strong>
+                  <span class="point-desc">움직임을 방해하지 않는 착용감</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="story-actions">
+              <a class="btn btn-primary" href="#featured">추천 시작하기</a>
+              <a class="btn btn-ghost" href="#review">후기 보기</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container" id="review" aria-label="고객 후기">
+        <div class="section-head section-head-row">
+          <div>
+            <h2 class="section-title">고객이 말하는 LUNE</h2>
+            <p class="section-sub">후기 영역은 나중에 API/DB로 연결할 예정입니다.</p>
+          </div>
+          <a class="link-cta" href="#more-review">
+            후기 더보기
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div class="testimonial-grid" role="list" aria-label="후기 카드">
+          <article class="testimonial" role="listitem">
+            <div class="testimonial-top">
+              <span class="avatar" aria-hidden="true">J</span>
+              <div>
+                <strong>지민</strong>
+                <span class="muted">30대 / 출근룩</span>
+              </div>
+            </div>
+            <p class="testimonial-body">
+              “어깨랑 허리 라인이 딱 예뻐요. 사진보다 실물이 더 부드럽고, 오래 입어도 편합니다.”
+            </p>
+            <div class="testimonial-bottom">
+              <span class="tag">핏 만족</span>
+              <span class="tag">톤 예쁨</span>
+            </div>
+          </article>
+
+          <article class="testimonial" role="listitem">
+            <div class="testimonial-top">
+              <span class="avatar" aria-hidden="true">H</span>
+              <div>
+                <strong>하연</strong>
+                <span class="muted">30대 / 데일리</span>
+              </div>
+            </div>
+            <p class="testimonial-body">
+              “색이 너무 과하지 않아서 어디든 매치가 돼요. 가방이랑 조합하면 완전 꾸안꾸 완성!”
+            </p>
+            <div class="testimonial-bottom">
+              <span class="tag">매치 쉬움</span>
+              <span class="tag">배송 빠름</span>
+            </div>
+          </article>
+
+          <article class="testimonial" role="listitem">
+            <div class="testimonial-top">
+              <span class="avatar" aria-hidden="true">S</span>
+              <div>
+                <strong>수아</strong>
+                <span class="muted">30대 / 모임룩</span>
+              </div>
+            </div>
+            <p class="testimonial-body">
+              “원피스가 가볍고 움직임이 좋아서 사진도 예쁘게 나왔어요. 또 구매할 것 같아요.”
+            </p>
+            <div class="testimonial-bottom">
+              <span class="tag">움직임 좋음</span>
+              <span class="tag">재구매</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container" id="more" aria-hidden="true" style="display:none"></section>
+
+      <section class="section container" id="newsletter" aria-label="뉴스레터">
+        <div class="newsletter">
+          <div class="newsletter-copy">
+            <h2 class="section-title newsletter-title">신상 · 할인 · 큐레이션 알림</h2>
+            <p class="section-sub">구독하면, 당신의 “오늘 무드”에 맞는 상품을 먼저 받아보세요.</p>
+          </div>
+          <form class="newsletter-form" action="#" method="post">
+            <label class="sr-only" for="email">이메일</label>
+            <input id="email" name="email" type="email" placeholder="이메일 주소를 입력하세요" required />
+            <button class="btn btn-primary" type="submit">구독하기</button>
+          </form>
+          <p class="newsletter-note muted">개인정보는 서비스 개선을 위한 최소한의 용도로만 사용됩니다. (기능은 추후 구현)</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" aria-label="사이트 푸터">
+      <div class="footer-inner container">
+        <div class="footer-brand">
+          <div class="logo" aria-label="LUNE SHOP">
+            <span class="logo-mark" aria-hidden="true"></span>
+            <div class="logo-text">
+              <span class="brand">LUNE</span>
+              <span class="brand-sub">SHOP</span>
+            </div>
+          </div>
+          <p class="footer-desc">
+            세련된 선택을 돕는 여성 30대를 위한 쇼핑몰 레이아웃 샘플입니다.
+          </p>
+          <div class="footer-social" aria-label="소셜 링크">
+            <a class="social" href="#" aria-label="인스타그램">Instagram</a>
+            <a class="social" href="#" aria-label="유튜브">YouTube</a>
+            <a class="social" href="#" aria-label="트위터">Twitter</a>
+          </div>
+        </div>
+
+        <div class="footer-cols" role="list" aria-label="푸터 링크">
+          <div class="footer-col" role="listitem">
+            <strong>고객센터</strong>
+            <a href="#">공지사항</a>
+            <a href="#">자주 묻는 질문</a>
+            <a href="#">배송/교환 안내</a>
+          </div>
+          <div class="footer-col" role="listitem">
+            <strong>회사</strong>
+            <a href="#">브랜드 소개</a>
+            <a href="#">제휴/문의</a>
+            <a href="#">채용</a>
+          </div>
+          <div class="footer-col" role="listitem">
+            <strong>서비스</strong>
+            <a href="#">주문 조회</a>
+            <a href="#">회원 혜택</a>
+            <a href="#">적립금 안내</a>
+          </div>
+          <div class="footer-col" role="listitem">
+            <strong>상담</strong>
+            <a href="#">채팅 상담</a>
+            <a href="#">전화 문의</a>
+            <a href="#">이메일 문의</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom container">
+        <span class="muted">© <span id="year"></span> LUNE SHOP. All rights reserved.</span>
+        <span class="muted">이 페이지는 레이아웃 샘플이며, 실제 결제/로그인 등 기능은 추후 구현 예정입니다.</span>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
+
